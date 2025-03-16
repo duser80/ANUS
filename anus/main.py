@@ -3,6 +3,8 @@ Anus - Autonomous Networked Utility System
 Main entry point for the Anus AI agent framework
 """
 
+import utils.transport
+import utils.session
 import argparse
 import sys
 from anus.core.orchestrator import AgentOrchestrator
